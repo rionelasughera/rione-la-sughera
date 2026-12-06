@@ -296,7 +296,6 @@
       <nav class="hidden md:flex items-center gap-4">
           <a href="#storia" class="text-xs font-semibold uppercase tracking-wider text-white/85 hover:text-primary transition">Storia</a>
           <a href="#eventi" class="text-xs font-semibold uppercase tracking-wider text-white/85 hover:text-primary transition">Eventi</a>
-          <a href="#pronostici" class="text-xs font-semibold uppercase tracking-wider text-red-400 hover:underline transition">Schedina Natale</a>
           <a href="#rosa" class="text-xs font-semibold uppercase tracking-wider text-white/85 hover:text-primary transition">Rosa 2026</a>
           <a href="#draft-section" class="text-xs font-semibold uppercase tracking-wider text-yellow-400 hover:underline transition">Draft & Battle</a>
           <a href="#carte" class="text-xs font-semibold uppercase tracking-wider text-yellow-400 hover:underline transition">Carte & Mercato</a>
@@ -310,7 +309,6 @@
     <div id="mobileMenu" class="hidden md:hidden bg-foreground border-t border-white/10 px-4 pb-4 max-h-[80vh] overflow-y-auto">
         <a href="#storia" class="mobile-link block py-2.5 font-display text-xl text-white/90 border-b border-white/10">Storia</a>
         <a href="#eventi" class="mobile-link block py-2.5 font-display text-xl text-white/90 border-b border-white/10">Eventi</a>
-        <a href="#pronostici" class="mobile-link block py-2.5 font-display text-xl text-red-400 border-b border-white/10">Schedina Alberi di Natale</a>
         <a href="#palmares" class="mobile-link block py-2.5 font-display text-xl text-white/90 border-b border-white/10">Palmarès</a>
         <a href="#rosa" class="mobile-link block py-2.5 font-display text-xl text-white/90 border-b border-white/10">Rosa 2026</a>
         <a href="#draft-section" class="mobile-link block py-2.5 font-display text-xl text-yellow-400 border-b border-white/10">Crea Squadra & Draft Battle</a>
@@ -379,103 +377,38 @@
     </div>
   </section>
 
-  <!-- EVENTI & SCHEDINA ALBERI DI NATALE CON PERCENTUALI (INIZIO A 0%) -->
+  <!-- EVENTI -->
   <section id="eventi" class="py-20 md:py-28 bg-primary text-primary-foreground relative overflow-hidden">
     <div class="relative max-w-6xl mx-auto px-4">
       <p class="font-bold uppercase tracking-[0.2em] text-sm text-white/80">Segnati la data</p>
       <h2 class="font-display text-5xl md:text-7xl mt-2 leading-none">PROSSIMI EVENTI</h2>
 
       <div class="mt-10 grid md:grid-cols-2 gap-8 items-stretch">
-        <!-- COLONNA EVENTI -->
-        <div class="flex flex-col gap-6">
-          <!-- CARD EVENTO 8 DICEMBRE -->
-          <article class="bg-background text-foreground rounded-2xl overflow-hidden shadow-xl flex flex-col flex-1">
-            <div class="bg-foreground text-white px-6 py-4 flex items-end gap-3 border-b-2 border-primary">
-              <span class="font-display text-7xl leading-none">8</span>
-              <span class="font-display text-3xl pb-1">DIC</span>
-            </div>
-            <div class="p-6 flex-1">
-              <h3 class="font-display text-3xl">Gli Alberi di Natale</h3>
-              <p class="text-primary font-semibold text-sm mt-1">I quattro rioni</p>
-              <p class="mt-3 text-muted-foreground">Ogni rione addobba il suo albero. Il nostro dovrà brillare più di tutti: il vincitore verrà decretato il giorno stesso da una giuria scelta e qualificata.</p>
-            </div>
-          </article>
-
-          <!-- CARD EVENTO 20 DICEMBRE -->
-          <article class="bg-background text-foreground rounded-2xl overflow-hidden shadow-xl flex flex-col flex-1">
-            <div class="bg-foreground text-white px-6 py-4 flex items-end gap-3 border-b-2 border-primary">
-              <span class="font-display text-7xl leading-none">20</span>
-              <span class="font-display text-3xl pb-1">DIC</span>
-            </div>
-            <div class="p-6 flex-1">
-              <h3 class="font-display text-3xl">La Corsa dei Babbi Natale</h3>
-              <p class="text-primary font-semibold text-sm mt-1">Evento natalizio</p>
-              <p class="mt-3 text-muted-foreground">Indossa il cappello rosso e partecipa con noi alla Corsa dei Babbi Natale! Un appuntamento festoso aperto a tutti per correre insieme e portare lo spirito natalizio per le vie di Orentano.</p>
-            </div>
-          </article>
-        </div>
-
-        <!-- BACHECA PRONOSTICI -->
-        <div id="pronostici" class="bg-zinc-950 text-white rounded-2xl p-6 sm:p-8 shadow-2xl border-2 border-yellow-400/60 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="bg-yellow-400 text-slate-950 font-black text-[10px] uppercase tracking-widest px-3 py-1 rounded-full">🎄 Schedina Rionale</span>
-              <span class="text-xs text-yellow-400 font-bold">Premio: +2 Pacchetti Extra!</span>
-            </div>
-            <h3 class="font-display text-3xl text-white">CHI VINCERÀ GLI ALBERI DI NATALE?</h3>
-            <p class="text-zinc-400 text-xs sm:text-sm mt-2">Fai il tuo pronostico ufficiale per la sfida dell'8 Dicembre! Guarda le percentuali in tempo reale basate sui voti della community.</p>
-
-            <div id="christmas-poll-options" class="mt-5 space-y-3">
-              <!-- RIONE LA SUGHERA -->
-              <button onclick="voteChristmasTree('Rione La Sughera')" class="poll-btn w-full text-left p-3.5 rounded-xl border border-white/15 bg-white/5 hover:border-red-500 hover:bg-red-500/20 transition flex flex-col gap-1.5 font-bold text-sm">
-                <div class="flex justify-between items-center w-full">
-                  <span>🦊 Rione La Sughera</span>
-                  <span id="pct-sughera" class="text-xs text-yellow-400 font-mono">0% (0 voti)</span>
-                </div>
-                <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
-                  <div id="bar-sughera" class="bg-red-600 h-full transition-all duration-500" style="width: 0%"></div>
-                </div>
-              </button>
-
-              <!-- RIONE BORGOVALLE -->
-              <button onclick="voteChristmasTree('Rione Borgovalle')" class="poll-btn w-full text-left p-3.5 rounded-xl border border-white/15 bg-white/5 hover:border-yellow-400 hover:bg-yellow-400/10 transition flex flex-col gap-1.5 font-bold text-sm">
-                <div class="flex justify-between items-center w-full">
-                  <span>🏰 Rione Borgovalle</span>
-                  <span id="pct-borgovalle" class="text-xs text-yellow-400 font-mono">0% (0 voti)</span>
-                </div>
-                <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
-                  <div id="bar-borgovalle" class="bg-amber-500 h-full transition-all duration-500" style="width: 0%"></div>
-                </div>
-              </button>
-
-              <!-- RIONE PADULE (CON CINGHIALE 🐗) -->
-              <button onclick="voteChristmasTree('Rione Padule')" class="poll-btn w-full text-left p-3.5 rounded-xl border border-white/15 bg-white/5 hover:border-yellow-400 hover:bg-yellow-400/10 transition flex flex-col gap-1.5 font-bold text-sm">
-                <div class="flex justify-between items-center w-full">
-                  <span>🐗 Rione Padule</span>
-                  <span id="pct-padule" class="text-xs text-yellow-400 font-mono">0% (0 voti)</span>
-                </div>
-                <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
-                  <div id="bar-padule" class="bg-emerald-600 h-full transition-all duration-500" style="width: 0%"></div>
-                </div>
-              </button>
-
-              <!-- RIONE LA SELVA (CON LUPO 🐺) -->
-              <button onclick="voteChristmasTree('Rione La Selva')" class="poll-btn w-full text-left p-3.5 rounded-xl border border-white/15 bg-white/5 hover:border-yellow-400 hover:bg-yellow-400/10 transition flex flex-col gap-1.5 font-bold text-sm">
-                <div class="flex justify-between items-center w-full">
-                  <span>🐺 Rione La Selva</span>
-                  <span id="pct-selva" class="text-xs text-yellow-400 font-mono">0% (0 voti)</span>
-                </div>
-                <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
-                  <div id="bar-selva" class="bg-sky-600 h-full transition-all duration-500" style="width: 0%"></div>
-                </div>
-              </button>
-            </div>
+        <!-- CARD EVENTO 8 DICEMBRE -->
+        <article class="bg-background text-foreground rounded-2xl overflow-hidden shadow-xl flex flex-col">
+          <div class="bg-foreground text-white px-6 py-4 flex items-end gap-3 border-b-2 border-primary">
+            <span class="font-display text-7xl leading-none">8</span>
+            <span class="font-display text-3xl pb-1">DIC</span>
           </div>
-
-          <div id="christmas-poll-status" class="mt-5 pt-4 border-t border-white/10 text-xs text-zinc-300">
-            Nessun pronostico ancora registrato per il tuo profilo.
+          <div class="p-6 flex-1">
+            <h3 class="font-display text-3xl">Gli Alberi di Natale</h3>
+            <p class="text-primary font-semibold text-sm mt-1">I quattro rioni</p>
+            <p class="mt-3 text-muted-foreground">Ogni rione addobba il suo albero. Il nostro dovrà brillare più di tutti: il vincitore verrà decretato il giorno stesso da una giuria scelta e qualificata.</p>
           </div>
-        </div>
+        </article>
+
+        <!-- CARD EVENTO 20 DICEMBRE -->
+        <article class="bg-background text-foreground rounded-2xl overflow-hidden shadow-xl flex flex-col">
+          <div class="bg-foreground text-white px-6 py-4 flex items-end gap-3 border-b-2 border-primary">
+            <span class="font-display text-7xl leading-none">20</span>
+            <span class="font-display text-3xl pb-1">DIC</span>
+          </div>
+          <div class="p-6 flex-1">
+            <h3 class="font-display text-3xl">La Corsa dei Babbi Natale</h3>
+            <p class="text-primary font-semibold text-sm mt-1">Evento natalizio</p>
+            <p class="mt-3 text-muted-foreground">Indossa il cappello rosso e partecipa con noi alla Corsa dei Babbi Natale! Un appuntamento festoso aperto a tutti per correre insieme e portare lo spirito natalizio per le vie di Orentano.</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -1026,7 +959,7 @@
             if (!container) return;
 
             if (diff <= 0) {
-                container.innerHTML = '<span class="text-white text-xl sm:text-2xl font-bold">IL PALIO È IN CORSO! 🔥</span>';
+                container.innerHTML = '<span class="text-white text-xl sm:text-2xl font-bold">IL PALIO NON È ANCORA INIZIATO</span>';
                 return;
             }
 
@@ -1240,64 +1173,6 @@
                 </div>
             `;
         }).join('');
-    }
-
-    // --- PRONOSTICI (PARTENZA DA 0 E % REALI) ---
-    function voteChristmasTree(rioneName) {
-        const username = getPlayerUsername();
-        localStorage.setItem('rione_xmas_vote', rioneName);
-
-        // Voti iniziali a 0 reali se non presenti
-        let allVotes = JSON.parse(localStorage.getItem('rione_all_xmas_votes')) || { "Rione La Sughera": 0, "Rione Borgovalle": 0, "Rione Padule": 0, "Rione La Selva": 0 };
-        
-        const hasVotedBefore = localStorage.getItem('rione_has_voted_xmas');
-        if (!hasVotedBefore) {
-            allVotes[rioneName] = (allVotes[rioneName] || 0) + 1;
-            localStorage.setItem('rione_has_voted_xmas', 'true');
-            localStorage.setItem('rione_all_xmas_votes', JSON.stringify(allVotes));
-        } else {
-            let prevVote = localStorage.getItem('rione_prev_xmas_vote');
-            if (prevVote && prevVote !== rioneName) {
-                if (allVotes[prevVote]) allVotes[prevVote] = Math.max(0, allVotes[prevVote] - 1);
-                allVotes[rioneName] = (allVotes[rioneName] || 0) + 1;
-                localStorage.setItem('rione_all_xmas_votes', JSON.stringify(allVotes));
-            }
-        }
-        localStorage.setItem('rione_prev_xmas_vote', rioneName);
-
-        renderChristmasPoll();
-        alert(`Pronostico salvato per ${username}: hai votato ${rioneName}!`);
-        syncProgressToCloud();
-    }
-
-    function renderChristmasPoll() {
-        const savedVote = localStorage.getItem('rione_xmas_vote');
-        const statusEl = document.getElementById('christmas-poll-status');
-        let allVotes = JSON.parse(localStorage.getItem('rione_all_xmas_votes')) || { "Rione La Sughera": 0, "Rione Borgovalle": 0, "Rione Padule": 0, "Rione La Selva": 0 };
-
-        const totalVotes = Object.values(allVotes).reduce((a, b) => a + b, 0) || 0;
-
-        const updateBar = (rioneKey, labelId, barId) => {
-            const v = allVotes[rioneKey] || 0;
-            const pct = totalVotes > 0 ? Math.round((v / totalVotes) * 100) : 0;
-            const lbl = document.getElementById(labelId);
-            const bar = document.getElementById(barId);
-            if (lbl) lbl.innerText = `${pct}% (${v} voti)`;
-            if (bar) bar.style.width = `${pct}%`;
-        };
-
-        updateBar("Rione La Sughera", "pct-sughera", "bar-sughera");
-        updateBar("Rione Borgovalle", "pct-borgovalle", "bar-borgovalle");
-        updateBar("Rione Padule", "pct-padule", "bar-padule");
-        updateBar("Rione La Selva", "pct-selva", "bar-selva");
-
-        if (statusEl) {
-            if (savedVote) {
-                statusEl.innerHTML = `✅ Il tuo pronostico ufficiale: <strong class="text-yellow-400">${savedVote}</strong>. Percentuali aggiornate per tutti!`;
-            } else {
-                statusEl.innerHTML = `Nessun pronostico ancora registrato per il tuo profilo. Vota qui sopra!`;
-            }
-        }
     }
 
     function createFutCardHTML(player) {
@@ -2115,7 +1990,6 @@
     renderAlbum();
     renderRosa2026();
     renderDraftPitch();
-    renderChristmasPoll();
     checkPackTimer();
     setInterval(checkPackTimer, 60000);
   </script>
