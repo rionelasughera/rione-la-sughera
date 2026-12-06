@@ -386,18 +386,34 @@
       <h2 class="font-display text-5xl md:text-7xl mt-2 leading-none">PROSSIMI EVENTI</h2>
 
       <div class="mt-10 grid md:grid-cols-2 gap-8 items-stretch">
-        <!-- CARD EVENTO -->
-        <article class="bg-background text-foreground rounded-2xl overflow-hidden shadow-xl flex flex-col">
-          <div class="bg-foreground text-white px-6 py-4 flex items-end gap-3 border-b-2 border-primary">
-            <span class="font-display text-7xl leading-none">8</span>
-            <span class="font-display text-3xl pb-1">DIC</span>
-          </div>
-          <div class="p-6 flex-1">
-            <h3 class="font-display text-3xl">Gli Alberi di Natale</h3>
-            <p class="text-primary font-semibold text-sm mt-1">I quattro rioni</p>
-            <p class="mt-3 text-muted-foreground">Ogni rione addobba il suo albero. Il nostro dovrà brillare più di tutti: il vincitore verrà decretato il giorno stesso da una giuria scelta e qualificata.</p>
-          </div>
-        </article>
+        <!-- COLONNA EVENTI -->
+        <div class="flex flex-col gap-6">
+          <!-- CARD EVENTO 8 DICEMBRE -->
+          <article class="bg-background text-foreground rounded-2xl overflow-hidden shadow-xl flex flex-col flex-1">
+            <div class="bg-foreground text-white px-6 py-4 flex items-end gap-3 border-b-2 border-primary">
+              <span class="font-display text-7xl leading-none">8</span>
+              <span class="font-display text-3xl pb-1">DIC</span>
+            </div>
+            <div class="p-6 flex-1">
+              <h3 class="font-display text-3xl">Gli Alberi di Natale</h3>
+              <p class="text-primary font-semibold text-sm mt-1">I quattro rioni</p>
+              <p class="mt-3 text-muted-foreground">Ogni rione addobba il suo albero. Il nostro dovrà brillare più di tutti: il vincitore verrà decretato il giorno stesso da una giuria scelta e qualificata.</p>
+            </div>
+          </article>
+
+          <!-- CARD EVENTO 20 DICEMBRE -->
+          <article class="bg-background text-foreground rounded-2xl overflow-hidden shadow-xl flex flex-col flex-1">
+            <div class="bg-foreground text-white px-6 py-4 flex items-end gap-3 border-b-2 border-primary">
+              <span class="font-display text-7xl leading-none">20</span>
+              <span class="font-display text-3xl pb-1">DIC</span>
+            </div>
+            <div class="p-6 flex-1">
+              <h3 class="font-display text-3xl">La Corsa dei Babbi Natale</h3>
+              <p class="text-primary font-semibold text-sm mt-1">Evento natalizio</p>
+              <p class="mt-3 text-muted-foreground">Indossa il cappello rosso e partecipa con noi alla Corsa dei Babbi Natale! Un appuntamento festoso aperto a tutti per correre insieme e portare lo spirito natalizio per le vie di Orentano.</p>
+            </div>
+          </article>
+        </div>
 
         <!-- BACHECA PRONOSTICI -->
         <div id="pronostici" class="bg-zinc-950 text-white rounded-2xl p-6 sm:p-8 shadow-2xl border-2 border-yellow-400/60 flex flex-col justify-between">
